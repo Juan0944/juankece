@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juan De Armando Saragih — Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog"></div>
+<nav>
+  <a class="logo" href="#home">J·D·A·S</a>
+  <div class="links" id="links">
+    <a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#photo">Foto</a><a href="#skills">Keahlian</a><a href="#projects">Proyek</a><a href="#journey">Perjalanan</a><a href="#quote">Kutipan</a><a href="#contact">Kontak</a>
+  </div>
+  <div style="display:flex;gap:8px"><button class="ic" id="theme" title="Ganti tema">☾</button><button class="ic burger" id="burger">☰</button></div>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <div class="tag">Mahasiswa Informatika · Portofolio</div>
+    <h1>Juan De Armando <span class="gold">Saragih</span></h1>
+    <div class="typed" id="typed"></div>
+    <p>Mahasiswa Informatika yang antusias membangun solusi digital yang rapi, fungsional, dan elegan. Selamat datang di portofolio saya.</p>
+    <a class="btn fill" href="#projects">Lihat Proyek</a><a class="btn out" href="#contact">Hubungi Saya</a>
+  </div>
+  <div class="badge pframe" onclick="zoomPhoto()" title="Klik untuk memperbesar / unggah foto"><img class="pimg" alt="Foto profil Juan"><span class="gold ph" style="font-family:'Playfair Display',serif;font-size:6rem">J</span></div>
+</section>
+
+<section id="about">
+  <div class="tag">Tentang</div><h2 class="rv">Profil <span class="gold">Singkat</span></h2>
+  <div class="grid rv">
+    <div class="card" onclick="openM('Nama Lengkap','Juan De Armando Saragih','👤')"><h3>Nama</h3><p>Juan De Armando Saragih</p></div>
+    <div class="card" onclick="copyNim()"><h3>NIM</h3><p>2403310693</p><span class="copy">Klik untuk menyalin</span></div>
+    <div class="card" onclick="openM('Jurusan','Informatika — mempelajari pemrograman, algoritma, basis data, jaringan, dan pengembangan perangkat lunak.','💻')"><h3>Jurusan</h3><p>Informatika</p></div>
+    <div class="card stat" onclick="openM('Semangat Belajar','Terus belajar teknologi baru dan membangun proyek nyata.','🔥')"><b data-n="100">0</b><p>% semangat belajar</p></div>
+  </div>
+</section>
+
+<section id="photo">
+  <div class="tag">Foto Profil</div><h2 class="rv">Wajah di Balik <span class="gold">Portofolio</span></h2>
+  <div class="card pbox rv" style="cursor:default">
+    <div class="big pframe" onclick="zoomPhoto()"><img class="pimg" alt="Foto profil Juan"><span class="gold ph">J</span></div>
+    <div style="max-width:380px">
+      <h3>Juan De Armando Saragih</h3>
+      <p class="muted">Informatika · NIM 2403310693</p>Ini adalah wajah saya yang paling keren.</p>
+      <div class="pact">
+        <label class="btn fill" style="cursor:pointer">Unggah Foto<input id="pfile" type="file" accept="image/*" hidden></label>
+        <button class="btn out" onclick="zoomPhoto()">Perbesar</button>
+        <button class="btn out" onclick="delPhoto()">Hapus</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="tag">Keahlian</div><h2 class="rv">Skill <span class="gold">Teknis</span></h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 50px">
+    <div class="skill"><div><span>HTML & CSS</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+    <div class="skill"><div><span>JavaScript</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+    <div class="skill"><div><span>Python</span><span>70%</span></div><div class="bar"><i data-w="70"></i></div></div>
+    <div class="skill"><div><span>Basis Data (SQL)</span><span>72%</span></div><div class="bar"><i data-w="72"></i></div></div>
+    <div class="skill"><div><span>Java / C++</span><span>65%</span></div><div class="bar"><i data-w="65"></i></div></div>
+    <div class="skill"><div><span>UI / UX Dasar</span><span>68%</span></div><div class="bar"><i data-w="68"></i></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="tag">Proyek</div><h2 class="rv">Karya <span class="gold">Pilihan</span></h2>
+  <div class="filters">
+    <button class="f on" data-f="all">Semua</button><button class="f" data-f="web">Web</button><button class="f" data-f="app">Aplikasi</button><button class="f" data-f="data">Data</button>
+  </div>
+  <div class="grid">
+    <div class="card pj" data-c="web" data-t="Website Portofolio" data-d="Website pribadi bergaya mewah dengan animasi, mode terang/gelap, dan navigasi interaktif." data-e="🌐"><div class="emo">🌐</div><h3>Website Portofolio</h3><p>Situs pribadi interaktif.</p><span class="t">HTML</span><span class="t">CSS</span><span class="t">JS</span></div>
+    <div class="card pj" data-c="app" data-t="Aplikasi Kasir" data-d="Aplikasi kasir sederhana untuk mencatat transaksi dan menghitung total otomatis." data-e="🧾"><div class="emo">🧾</div><h3>Aplikasi Kasir</h3><p>Pencatatan transaksi sederhana.</p><span class="t">Java</span><span class="t">SQL</span></div>
+    <div class="card pj" data-c="data" data-t="Analisis Data" data-d="Analisis dan visualisasi data menggunakan Python untuk menemukan pola menarik." data-e="📊"><div class="emo">📊</div><h3>Analisis Data</h3><p>Visualisasi data dengan Python.</p><span class="t">Python</span><span class="t">Pandas</span></div>
+    <div class="card pj" data-c="web" data-t="Sistem Informasi Akademik" data-d="Sistem informasi berbasis web untuk mengelola data mahasiswa dan nilai." data-e="🎓"><div class="emo">🎓</div><h3>Sistem Akademik</h3><p>Pengelolaan data mahasiswa.</p><span class="t">PHP</span><span class="t">MySQL</span></div>
+  </div>
+  <p class="muted" style="margin-top:16px">Klik kartu untuk melihat detail. Ganti isi proyek sesuai karya asli Anda.</p>
+</section>
+
+<section id="journey">
+  <div class="tag">Perjalanan</div><h2 class="rv">Pendidikan & <span class="gold">Pengalaman</span></h2>
+  <div class="tl rv">
+    <div class="it"><small>2024 — Sekarang</small><h3>S1 Informatika</h3><p class="muted">Mahasiswa dengan NIM 2403310693, mendalami pemrograman dan rekayasa perangkat lunak.</p></div>
+    <div class="it"><small>Aktif</small><h3>Proyek Pribadi & Kuliah</h3><p class="muted">Membangun website, aplikasi, dan analisis data untuk mengasah kemampuan.</p></div>
+    <div class="it"><small>Target</small><h3>Software Developer</h3><p class="muted">Berkarier di bidang teknologi dan menciptakan produk digital bermanfaat.</p></div>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="tag">Kata Bijak</div><h2 class="rv">Kutipan <span class="gold">Romawi Kuno</span></h2>
+  <div class="qbox rv" id="qbox">
+    <div class="lat" id="qlat"></div>
+    <div class="idn" id="qidn"></div>
+    <p class="exp" id="qexp"></p>
+    <span class="src" id="qsrc"></span>
+    <button class="btn fill" id="qnext" style="margin:0 6px 8px">Kutipan Berikutnya ↻</button>
+    <button class="btn out" id="qcopy" style="margin:0 6px 8px;background:none">Salin Kutipan</button>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="tag">Kontak</div><h2 class="rv">Mari <span class="gold">Terhubung</span></h2>
+  <form id="form">
+    <input id="n" placeholder="Nama Anda" required>
+    <input id="m" type="email" placeholder="Email Anda" required>
+    <textarea id="p" rows="5" placeholder="Pesan" required></textarea>
+    <button class="btn fill" style="margin:0" type="submit">Kirim via Email ✉</button>
+  </form>
+  <div class="soc">
+    <a class="btn out" href="mailto:email@contoh.com">Email</a>
+    <a class="btn out" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn out" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn out" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</section>
+
+<footer>© 2026 Juan De Armando Saragih · NIM 2403310693 · Informatika</footer>
+
+<button class="ic" id="top" onclick="scrollTo({top:0})">↑</button>
+<div id="toast"></div>
+<div id="modal"><div class="box"><button class="x" onclick="closeM()">×</button><div id="me" style="font-size:2.4rem"></div><h3 id="mt" class="gold" style="font-size:1.6rem;margin:6px 0 10px"></h3><p id="md" class="muted"></p></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
